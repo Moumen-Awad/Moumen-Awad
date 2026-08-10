@@ -1,6 +1,6 @@
 # Hi, I'm Moumen Awad 👋
 
-### Data Scientist · AI Engineer · PhD Candidate
+### Data Scientist · AI & Data Engineer
 
 Building robust, explainable ML systems that bridge rigorous theory with industrial-scale implementation.
 
@@ -14,7 +14,7 @@ Building robust, explainable ML systems that bridge rigorous theory with industr
 - 🖥️ Graduate coursework in CS @ **King AbdulAziz University**, completed with Distinction (GPA 4.94/5.00)
 - 🔬 Former member of the **Aziz Supercomputer Section**, working on parallel optimization at scale
 - 💼 Data Scientist Intern @ **Sanofi**, building forecasting models across 6 international markets
-- 🌍 Based in Paris, France
+- 🌍 Based in Paris - Île-de-France, France
 - 🗣️ Arabic (native) · English (fluent) · French (B1)
 - ⚡ Interested in explainable AI, resilient distributed systems, and intelligent systems for large-scale physical infrastructure
 
